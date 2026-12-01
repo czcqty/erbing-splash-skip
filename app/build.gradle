@@ -3,15 +3,21 @@ plugins {
 }
 
 android {
-    namespace = 'local.erbing.splashskip'
+    namespace = 'io.github.czcqty.erbingsplashskip'
     compileSdk = 36
 
     defaultConfig {
-        applicationId = 'local.erbing.splashskip'
+        applicationId = 'io.github.czcqty.erbingsplashskip'
         minSdk = 33
         targetSdk = 36
         versionCode = 11
         versionName = '0.11.0'
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix = '.debug'
+        }
     }
 
     compileOptions {

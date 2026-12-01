@@ -1,4 +1,4 @@
-package local.erbing.splashskip;
+package io.github.czcqty.erbingsplashskip;
 
 import android.app.Activity;
 import android.app.Application;

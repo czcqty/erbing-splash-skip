@@ -6,3 +6,6 @@
 /device-info.txt
 /input-apk/
 /platform-tools-latest-windows/
+*.jks
+*.keystore
+*.p12
