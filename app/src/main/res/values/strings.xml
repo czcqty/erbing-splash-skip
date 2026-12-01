@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_name">二柄开屏跳过</string>
+    <string name="module_description">隔离二柄 9.7.9 的开屏广告，等原生首页完成初始化。</string>
+</resources>

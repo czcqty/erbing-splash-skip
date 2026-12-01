@@ -1,0 +1,8 @@
+/.gradle/
+/.idea/
+/build/
+/app/build/
+/local.properties
+/device-info.txt
+/input-apk/
+/platform-tools-latest-windows/
